@@ -1,0 +1,1 @@
+# mikro-orm-6-6-8-migrator-issue
